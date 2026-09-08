@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<TargetFrameworks>net10.0-android</TargetFrameworks>
@@ -47,11 +47,9 @@
 	<ItemGroup>
 		<!-- App Icon -->
 		<MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\math.svg" Color="#512BD4" />
-		
 
 		<!-- Splash Screen -->
-		<MauiSplashScreen Include="Resources\Splash\math_splash.png" Color="#FFFFFF"/>
-	
+		<MauiSplashScreen Include="Resources\Splash\math_splash.png" Color="#FFFFFF" />
 
 		<!-- Images -->
 		<MauiImage Include="Resources\Images\*" />
@@ -62,11 +60,6 @@
 
 		<!-- Raw Assets (also remove the "Resources\Raw" prefix) -->
 		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
-	</ItemGroup>
-
-	<ItemGroup>
-	  <None Remove="Resources\AppIcon\math.svg" />
-	  <None Remove="Resources\Splash\math_splash.png" />
 	</ItemGroup>
 
 	<ItemGroup>
